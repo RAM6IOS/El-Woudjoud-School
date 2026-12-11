@@ -1,0 +1,612 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدرسة الوجود — El Woudjoud School | البليدة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2e1edf0c27cb8f9b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#B51F2B',
+        'on-brand-red': '#FFFFFF',
+        'brand-burgundy': '#741B25',
+        'on-brand-burgundy': '#FFFFFF',
+        'brand-charcoal': '#242424',
+        'on-brand-charcoal': '#FFFFFF',
+        'brand-ivory': '#F7F0E3',
+        'on-brand-ivory': '#1E1B14',
+        'brand-gold': '#C49A48',
+        'on-brand-gold': '#1E1B14',
+        'brand-beige': '#EAE0D0',
+        'on-brand-beige': '#1E1B14',
+        'primary': '#910018',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B51F2B',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#7B5807',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F7E3B5',
+        'on-secondary-container': '#271900',
+        'surface': '#FFF9EE',
+        'surface-dim': '#EAE0D0',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#F7F0E3',
+        'surface-container-high': '#EEE7DB',
+        'surface-container-highest': '#E8E2D5',
+        'on-surface': '#1E1B14',
+        'on-surface-variant': '#5A403F',
+        'outline': '#8E706E',
+        'outline-variant': '#DFD3C3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'latin-body': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html[lang="fr"] body {
+      font-family: 'Nunito Sans', 'Cairo', sans-serif;
+    }
+    html[lang="fr"] .font-display,
+    html[lang="fr"] .font-headline,
+    html[lang="fr"] .font-title,
+    html[lang="fr"] .font-body,
+    html[lang="fr"] .font-label {
+      font-family: 'Nunito Sans', 'Cairo', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Original El Woudjoud Logo -->
+      <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="bg-surface-container-lowest rounded-sm p-1 border border-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArb5DtucEVHHCu9jknVDSjfAV7KF3j2weBBh5tGGICaFg5HBMz5-YTcUmbzys9CjTOnTNuJlZT60TWgYACkIBbgPng74Ay4mB_RC1o7BQAnwieEYQW4QGfkDM1PjJX4GCP9KfXtGiQtgzvDASs43bYPo5f4JbJ46yf0JpXQRP1aMCgVQVM1Xll_eUM8bCqFfNB57Tt7It0-K9oyjm-Y001V2ZfwqRhAKycQUg9g_CAykoht0A28Lt19fA" alt="شعار مدرسة الوجود — El Woudjoud School" class="h-12 w-auto object-contain" data-stitch-original-src="a2ea75aa602bc71a===../../uploads/download-1-ab8006.jpg">
+        </div>
+        <div class="hidden sm:flex flex-col">
+          <span class="font-headline text-title-md text-on-surface" data-ar="مدرسة الوجود" data-fr="El Woudjoud School" data-design-text-token="title-md">مدرسة الوجود</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-ar="البليدة، الجزائر" data-fr="Blida, Algérie" data-design-text-token="label-sm">البليدة، الجزائر</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="القائمة الرئيسية" class="hidden xl:flex items-center gap-gutter-md">
+        <a href="#hero" class="font-label text-label-md text-primary px-2 py-1 border-b-2 border-primary" data-ar="الرئيسية" data-fr="Accueil" data-design-text-token="label-md">الرئيسية</a>
+        <a href="#about" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="من نحن" data-fr="À propos" data-design-text-token="label-md">من نحن</a>
+        <a href="#programs" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="برامجنا التعليمية" data-fr="Programmes" data-design-text-token="label-md">برامجنا التعليمية</a>
+        <a href="#activities" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="الأنشطة" data-fr="Activités" data-design-text-token="label-md">الأنشطة</a>
+        <a href="#news" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="الأخبار والإعلانات" data-fr="Actualités" data-design-text-token="label-md">الأخبار والإعلانات</a>
+        <a href="#activities" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="معرض الصور" data-fr="Galerie" data-design-text-token="label-md">معرض الصور</a>
+        <a href="#cta-inquiry" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="التسجيل" data-fr="Inscription" data-design-text-token="label-md">التسجيل</a>
+        <a href="#footer-contact" class="font-label text-label-md text-on-surface hover:text-primary px-2 py-1" data-ar="اتصل بنا" data-fr="Contact" data-design-text-token="label-md">اتصل بنا</a>
+      </nav>
+
+      <!-- Actions: Language Switcher + Primary CTA + Mobile Toggle -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- Language Selector -->
+        <div class="inline-flex items-center rounded-full bg-surface-container border border-outline-variant p-1" role="group" aria-label="اختيار اللغة">
+          <button id="btn-lang-ar" type="button" onclick="setLanguage(&#39;ar&#39;)" class="px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm" aria-pressed="true">
+            <span data-design-text-token="label-sm">العربية</span>
+          </button>
+          <button id="btn-lang-fr" type="button" onclick="setLanguage(&#39;fr&#39;)" class="px-3 py-1 rounded-full text-on-surface font-label text-label-sm hover:text-primary" aria-pressed="false">
+            <span data-design-text-token="label-sm">FR</span>
+          </button>
+        </div>
+
+        <!-- Header Primary CTA -->
+        <a href="#cta-inquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-primary text-on-primary hover:bg-brand-burgundy shadow-sm">
+          <span class="font-label text-label-lg" data-ar="استفسر عن التسجيل" data-fr="Demander des infos" data-design-text-token="label-lg">استفسر عن التسجيل</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="فتح القائمة" aria-expanded="false" onclick="toggleMobileMenu()" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Menu -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-surface-container-lowest border-t border-outline-variant px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="القائمة للجوال">
+        <a href="#hero" onclick="closeMobileMenu()" class="font-label text-label-lg text-primary py-2 px-3 rounded-md bg-surface-container-low" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+        <a href="#about" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="من نحن" data-fr="À propos">من نحن</a>
+        <a href="#programs" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="برامجنا التعليمية" data-fr="Programmes">برامجنا التعليمية</a>
+        <a href="#activities" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="الأنشطة" data-fr="Activités">الأنشطة</a>
+        <a href="#news" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="الأخبار والإعلانات" data-fr="Actualités">الأخبار والإعلانات</a>
+        <a href="#activities" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="معرض الصور" data-fr="Galerie">معرض الصور</a>
+        <a href="#cta-inquiry" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="التسجيل" data-fr="Inscription">التسجيل</a>
+        <a href="#footer-contact" onclick="closeMobileMenu()" class="font-label text-label-lg text-on-surface hover:text-primary py-2 px-3 rounded-md" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+        <a href="#cta-inquiry" onclick="closeMobileMenu()" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-3 rounded-md bg-primary text-on-primary font-label text-label-lg" data-ar="استفسر عن التسجيل" data-fr="Demander des infos">استفسر عن التسجيل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- B. Hero Section -->
+    <section id="hero" class="bg-surface py-12 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Text Content -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center self-start gap-gutter-sm px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container border border-brand-gold">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_stories</span>
+            <span class="font-label text-label-md" data-ar="معًا نصنع مستقبلًا أفضل لأبنائنا" data-fr="Ensemble, construisons le meilleur avenir" data-design-text-token="label-md">معًا نصنع مستقبلًا أفضل لأبنائنا</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-ar="مدرسة الوجود… معًا نصنع مستقبلًا أفضل لأبنائنا" data-fr="El Woudjoud School — Ensemble, construisons le meilleur avenir pour nos enfants.">مدرسة الوجود… معًا نصنع مستقبلًا أفضل لأبنائنا</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-ar="مساحة للتعلم والاكتشاف والإبداع، نرافق فيها أبناءنا في خطواتهم التعليمية ونشجعهم على تنمية قدراتهم ومهاراتهم." data-fr="Un environnement d&#39;apprentissage, de découverte et de créativité, où nous accompagnons les enfants dans leur parcours éducatif.">مساحة للتعلم والاكتشاف والإبداع، نرافق فيها أبناءنا في خطواتهم التعليمية ونشجعهم على تنمية قدراتهم ومهاراتهم.</p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <a href="#about" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-brand-red text-on-brand-red hover:bg-brand-burgundy shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+              <span class="font-label text-label-lg" data-ar="اكتشف مدرستنا" data-fr="Découvrir notre école" data-design-text-token="label-lg">اكتشف مدرستنا</span>
+            </a>
+
+            <a href="#footer-contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-surface-container-lowest text-primary border border-primary hover:bg-surface-container-low">
+              <span class="font-label text-label-lg" data-ar="تواصل معنا" data-fr="Nous contacter" data-design-text-token="label-lg">تواصل معنا</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Photo -->
+        <div class="lg:col-span-6">
+          <div class="bg-surface-container-lowest rounded-xl p-gutter-md border border-outline-variant shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj3WxYka6uCrz0qkXohSDZhpxSAADlEgLVjsrwvibf_VsJ75vwDN4pSxC44AaF69Z-fFA-9GqRvb_Fg-ozQ4DYlN-gTU-8MF3KIL7ab-DHnE98NLsEaFAf18ckmG5Cb42IpVRDfmhytsUMchzH3C6h4KuU8B9RDVpDnV80dbaC3J2sE9AZEzsDaz7MgXGX58QcA4yUNwpaN90bdjY88TPmKFeFYQZ5YKrJPm0dpebI0GRKZJOelfiMcXSzh26iF7A" alt="البيئة التعليمية والمكتبة في مدرسة الوجود — البليدة" class="w-full h-80 lg:h-96 object-cover rounded-lg" data-stitch-original-src="9ec937b3d41748ff===../../images/hero_school_environment.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About Section -->
+    <section id="about" class="bg-surface-container-lowest py-16 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- School Building Photo -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="bg-surface-container-lowest rounded-xl p-gutter-sm border border-outline-variant shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAo_T0PF4ALtfxBf76qlU4m54XDnUl4es2AziuSkAOQB0lTq5HVbSUMJwMUYt8Y8ev0NKdnLTrXlsSx9R2GvDM5H1PNQKUiguYxLTA9thtqGm6_hXKUHdWGMMc8_xI5z-kVi6BW9MSkN9WKKrlvA5S2rifP7AXjdClHr4oeS8PVL-2izLcn9nhf9YYUCEvCYLydfVF38dCbzevvzRYUIjoOpuShGGRed5P6pSOlvjkrkv9Do3vZ28fctubrX5LxXQ" alt="مبنى ومدخل مدرسة الوجود — البليدة" class="w-full h-72 object-cover rounded-lg" data-stitch-original-src="362be4409cd6c7c5===../../images/about_school_building.jpg">
+          </div>
+        </div>
+
+        <!-- About Copy -->
+        <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-gutter-md">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center self-start px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container">
+            <span class="font-label text-label-sm" data-ar="عن المدرسة" data-fr="À propos de l&#39;école" data-design-text-token="label-sm">عن المدرسة</span>
+          </span>
+
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-ar="مرحبًا بكم في مدرسة الوجود" data-fr="Bienvenue à El Woudjoud School" data-design-text-token="headline-lg">مرحبًا بكم في مدرسة الوجود</h2>
+
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-ar="مدرسة الوجود مؤسسة تعليمية تهتم بمرافقة الأطفال في رحلتهم التعليمية، من خلال أنشطة تعليمية وتربوية تشجع على التعلم والاكتشاف وتنمية المهارات." data-fr="El Woudjoud School est un établissement éducatif dédié à l&#39;accompagnement des enfants dans leur parcours scolaire, à travers des activités pédagogiques qui favorisent la découverte et l&#39;épanouissement." data-design-text-token="body-lg">مدرسة الوجود مؤسسة تعليمية تهتم بمرافقة الأطفال في رحلتهم التعليمية، من خلال أنشطة تعليمية وتربوية تشجع على التعلم والاكتشاف وتنمية المهارات.</p>
+
+          <p class="font-body text-body-sm text-on-surface-variant" data-ar="نص مقترح قابل للتعديل والمراجعة من طرف إدارة المدرسة." data-fr="Texte proposé soumis à l&#39;approbation de la direction de l&#39;école." data-design-text-token="body-sm">نص مقترح قابل للتعديل والمراجعة من طرف إدارة المدرسة.</p>
+
+          <div class="pt-2">
+            <a href="#programs" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-primary hover:text-brand-burgundy">
+              <span data-ar="اكتشف المزيد" data-fr="En savoir plus" data-design-text-token="label-lg">اكتشف المزيد</span>
+              <span class="material-symbols-outlined text-title-md js-dir-arrow" aria-hidden="true">arrow_back</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Educational Programs -->
+    <section id="programs" class="bg-surface py-16 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span class="font-label text-label-md text-primary" data-ar="المسارات التربوية" data-fr="Parcours pédagogiques" data-design-text-token="label-md">المسارات التربوية</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-ar="رحلة التعلم تبدأ هنا" data-fr="Le parcours d&#39;apprentissage commence ici" data-design-text-token="headline-lg">رحلة التعلم تبدأ هنا</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Card 01 — التعليم التحضيري -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6xZHxMVql_O6kQFhLqeL6MBIP3fNdvjSwdr1Cfu5eVBKBMNT9eGoD5nx8Mamm521Zj2HiAlIYHfOx1L3DDI75qBggRQHFzY86isZcmSWItmFF9zn9YYNJu2XJHp7s0rdwgnUnoTBTKQlyBdtv6hZPAt2r4WpEv_MQUshjuHj4nbQt6fzUDBBx6vs390nL_yUwTNUBagOb1RXaGLNgDmaJq1WlHYMndbgG6jyTSr-U-4StDwVUaTK-1adW" alt="أنشطة التعليم التحضيري في مدرسة الوجود" class="w-full h-48 object-cover border-b border-outline-variant" data-stitch-original-src="7303f1864f3d1f68===../../images/program_preschool.jpg">
+            <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="التعليم التحضيري" data-fr="Préscolaire" data-design-text-token="title-lg">التعليم التحضيري</h3>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg flex-1">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="أنشطة تربوية وتعليمية تساعد الأطفال على التعلم والاكتشاف من خلال تجارب مناسبة لمرحلتهم." data-fr="Des activités éducatives et ludiques qui aident les enfants à apprendre et découvrir à travers des expériences adaptées à leur âge." data-design-text-token="body-md">أنشطة تربوية وتعليمية تساعد الأطفال على التعلم والاكتشاف من خلال تجارب مناسبة لمرحلتهم.</p>
+            </div>
+          </article>
+
+          <!-- Card 02 — الأنشطة المدرسية -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD84rr_YxjR6ACB7k-Ugjv3riVxpBjCAKX921Q0rGBjnX72Tkkjsy9E4TyJ13HXn3a3QJJ1ljxByE5vYtiDkQwionfgsbsouAbErn7RtF_n1mXdwJoIb0pHBiUblXErmJL7LhRG01Ga_-The8eePdqMecuuVhlo9yD9jAK17Y3RvkGbysY_QWtFulUiplHr7A6aCMwbbHbYcpZVsmnga8Am-oBU43jqi9kXjiJ6Auy0HrXW4wFBGTAC-3d7s5Qt4i-b2Iw" alt="الأنشطة المدرسية والأقسام التعليمية" class="w-full h-48 object-cover border-b border-outline-variant" data-stitch-original-src="b73a7d203c06dc38===../../images/program_school_activities.jpg">
+            <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="الأنشطة المدرسية" data-fr="Activités scolaires" data-design-text-token="title-lg">الأنشطة المدرسية</h3>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg flex-1">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="أنشطة تعليمية متنوعة تشجع التلاميذ على المشاركة والتفاعل وتنمية مهاراتهم." data-fr="Des activités pédagogiques variées qui encouragent la participation, l&#39;interaction et le développement des compétences des élèves." data-design-text-token="body-md">أنشطة تعليمية متنوعة تشجع التلاميذ على المشاركة والتفاعل وتنمية مهاراتهم.</p>
+            </div>
+          </article>
+
+          <!-- Card 03 — التعلم التفاعلي -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcR8JoukcQZilVqQm5B0Jk0IdICV4AcefHnZZPY8bY3CcQ74HDWn0IrHSTroGFp8moIH0hOGp0xZNW6eOASN5ugfVWFon5wAH_9OeFKFc3wd7oyoB8IhIkGNrKaLY8uecd6sbwW5xBEwqyHxI2jImQIlZwUB6LgoFcTonv45mIm_JXiQgbYuppRWhDDA-7vdmpnO72yfb9FQFr24I7AHIf-TStnXCB53Cuo7FKPAo9s03f7iSsPCdRIuxkfov2v57nQE-gJoE" alt="التعلم التفاعلي والألعاب التربوية" class="w-full h-48 object-cover border-b border-outline-variant" data-stitch-original-src="e241c3283f3562ab===../../images/program_interactive_learning.jpg">
+            <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="التعلم التفاعلي" data-fr="Apprentissage interactif" data-design-text-token="title-lg">التعلم التفاعلي</h3>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg flex-1">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="تجارب تعليمية وألعاب تربوية تجعل التعلم أكثر تفاعلًا ومتعة." data-fr="Des expériences pédagogiques et des jeux éducatifs qui rendent l&#39;apprentissage plus interactif et stimulant." data-design-text-token="body-md">تجارب تعليمية وألعاب تربوية تجعل التعلم أكثر تفاعلًا ومتعة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Our Educational Environment -->
+    <section id="environment" class="bg-surface-container-low py-16 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-primary" data-ar="بيئتنا التعليمية" data-fr="Notre environnement éducatif" data-design-text-token="label-md">بيئتنا التعليمية</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-ar="نتعلم، نبدع، ونكبر معًا" data-fr="Apprendre, créer et grandir ensemble" data-design-text-token="headline-lg">نتعلم، نبدع، ونكبر معًا</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-12 h-12 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">explore</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-ar="التعلم والاكتشاف" data-fr="Apprentissage et découverte" data-design-text-token="title-lg">التعلم والاكتشاف</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="فضاءات تعليمية تشجع الفضول المعرفي وتمنح الطفل ثقة في طرح الأسئلة والاستكشاف." data-fr="Des espaces pédagogiques qui encouragent la curiosité et donnent confiance aux enfants." data-design-text-token="body-md">فضاءات تعليمية تشجع الفضول المعرفي وتمنح الطفل ثقة في طرح الأسئلة والاستكشاف.</p>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-12 h-12 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">groups</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-ar="الأنشطة التفاعلية" data-fr="Activités interactives" data-design-text-token="title-lg">الأنشطة التفاعلية</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="ورشات جماعية وألعاب تربوية تعزز روح التعاون والمشاركة الإيجابية داخل القسم." data-fr="Des ateliers collectifs et jeux éducatifs favorisant l&#39;esprit d&#39;équipe et l&#39;échange." data-design-text-token="body-md">ورشات جماعية وألعاب تربوية تعزز روح التعاون والمشاركة الإيجابية داخل القسم.</p>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-12 h-12 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">psychology</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-ar="تنمية المهارات" data-fr="Développement des compétences" data-design-text-token="title-lg">تنمية المهارات</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="مرافقة متدرجة لقدرات كل تلميذ في القراءة والتعبير والعمل اليدوي والوعي البيئي." data-fr="Un accompagnement attentif des capacités de chaque élève en expression et créativité." data-design-text-token="body-md">مرافقة متدرجة لقدرات كل تلميذ في القراءة والتعبير والعمل اليدوي والوعي البيئي.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. School Activities Preview -->
+    <section id="activities" class="bg-surface-container-lowest py-16 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-primary" data-ar="الحياة المدرسية" data-fr="Vie scolaire" data-design-text-token="label-md">الحياة المدرسية</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-ar="الحياة المدرسية في الوجود" data-fr="La vie scolaire à El Woudjoud" data-design-text-token="headline-lg">الحياة المدرسية في الوجود</h2>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="flex flex-wrap gap-gutter-sm" role="tablist" aria-label="تصفية الأنشطة">
+            <button type="button" onclick="filterActivities(&#39;all&#39;, this)" class="js-act-filter px-4 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm" data-ar="الكل" data-fr="Tout">الكل</button>
+            <button type="button" onclick="filterActivities(&#39;learning&#39;, this)" class="js-act-filter px-4 py-1.5 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary font-label text-label-sm" data-ar="تعليمية" data-fr="Éducatives">تعليمية</button>
+            <button type="button" onclick="filterActivities(&#39;nature&#39;, this)" class="js-act-filter px-4 py-1.5 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary font-label text-label-sm" data-ar="البيئة" data-fr="Nature">البيئة</button>
+            <button type="button" onclick="filterActivities(&#39;events&#39;, this)" class="js-act-filter px-4 py-1.5 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary font-label text-label-sm" data-ar="مناسبات واحتفالات" data-fr="Événements">مناسبات واحتفالات</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="#cta-inquiry" data-category="learning" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD84rr_YxjR6ACB7k-Ugjv3riVxpBjCAKX921Q0rGBjnX72Tkkjsy9E4TyJ13HXn3a3QJJ1ljxByE5vYtiDkQwionfgsbsouAbErn7RtF_n1mXdwJoIb0pHBiUblXErmJL7LhRG01Ga_-The8eePdqMecuuVhlo9yD9jAK17Y3RvkGbysY_QWtFulUiplHr7A6aCMwbbHbYcpZVsmnga8Am-oBU43jqi9kXjiJ6Auy0HrXW4wFBGTAC-3d7s5Qt4i-b2Iw" alt="الأنشطة التعليمية في مدرسة الوجود" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="b73a7d203c06dc38===../../images/program_school_activities.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="الأنشطة التعليمية" data-fr="Activités éducatives" data-design-text-token="title-lg">الأنشطة التعليمية</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="تطبيقات صفية تدعم الفهم والمشاركة الفعالة." data-fr="Exercices en classe favorisant la compréhension." data-design-text-token="body-sm">تطبيقات صفية تدعم الفهم والمشاركة الفعالة.</p>
+            </div>
+          </a>
+
+          <a href="#cta-inquiry" data-category="learning" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcR8JoukcQZilVqQm5B0Jk0IdICV4AcefHnZZPY8bY3CcQ74HDWn0IrHSTroGFp8moIH0hOGp0xZNW6eOASN5ugfVWFon5wAH_9OeFKFc3wd7oyoB8IhIkGNrKaLY8uecd6sbwW5xBEwqyHxI2jImQIlZwUB6LgoFcTonv45mIm_JXiQgbYuppRWhDDA-7vdmpnO72yfb9FQFr24I7AHIf-TStnXCB53Cuo7FKPAo9s03f7iSsPCdRIuxkfov2v57nQE-gJoE" alt="الألعاب التربوية التفاعلية" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="e241c3283f3562ab===../../images/program_interactive_learning.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="الألعاب التربوية" data-fr="Jeux éducatifs" data-design-text-token="title-lg">الألعاب التربوية</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="التعلم باللعب لتنمية التركيز والمهارات الحركية." data-fr="Apprendre par le jeu pour développer la concentration." data-design-text-token="body-sm">التعلم باللعب لتنمية التركيز والمهارات الحركية.</p>
+            </div>
+          </a>
+
+          <a href="#cta-inquiry" data-category="learning" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtVfSRGO_BEJOL-tNmT7iF_hePGQUsMQMEjfIZafvAgNDrdp0furgIsVhqBIohTMX5bLQJxSgWgvkJZ-he0hEtrtrpTPDJd3_uqtlvqCGwI-MPYupAHVojGUEq8jUJwb23WgS_zTnGk5tFeZsG1MlokKv7iM2PvNlCUUqqLKnxrkYMKjw4J0_nMxbfx6JC0nXT0AhFZ2c8LQAvUsX5UPPgi0n9y6iRQLjg795rqJKhiEt_pTRYeYpMg28" alt="تعليم الحروف والقراءة الأولى" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="b94e4f6c862dbf17===../../images/activity_letters.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="تعليم الحروف" data-fr="Apprentissage des lettres" data-design-text-token="title-lg">تعليم الحروف</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="أساليب مبسطة لإتقان الحروف والقراءة الأولى." data-fr="Approches adaptées pour découvrir les lettres et la lecture." data-design-text-token="body-sm">أساليب مبسطة لإتقان الحروف والقراءة الأولى.</p>
+            </div>
+          </a>
+
+          <a href="#cta-inquiry" data-category="nature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJMWF4t75K0kHBGUaBM8CRRalCTDY-rnsQZNhIK0KQi_e7EA_Ou9qw2fNWHX86K_vCWZZ2NBlRNCTsZL62LBpyKSx5lASPIOZmaAkUCCsI6N7JjhrdUzOtLslEJpxMlUlGiVQctDZG2myaC4bPdvlyJ86h20FP8K_7WVeaKWTeR0cAcOjWwRGq4Qw2Dv63F_Ehtpkt6pxZUr4o63BfZpUVRxe1T6GzRspphty5jMUajmVlpQwK8pUI" alt="أنشطة الطبيعة والبيئة في المدرسة" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="69316f9c1a85998d===../../images/activity_nature.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="الطبيعة والبيئة" data-fr="Nature et environnement" data-design-text-token="title-lg">الطبيعة والبيئة</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="توعية الأطفال بأهمية الأشجار والحفاظ على البيئة." data-fr="Sensibilisation à la protection des arbres et de la nature." data-design-text-token="body-sm">توعية الأطفال بأهمية الأشجار والحفاظ على البيئة.</p>
+            </div>
+          </a>
+
+          <a href="#cta-inquiry" data-category="events" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj3WxYka6uCrz0qkXohSDZhpxSAADlEgLVjsrwvibf_VsJ75vwDN4pSxC44AaF69Z-fFA-9GqRvb_Fg-ozQ4DYlN-gTU-8MF3KIL7ab-DHnE98NLsEaFAf18ckmG5Cb42IpVRDfmhytsUMchzH3C6h4KuU8B9RDVpDnV80dbaC3J2sE9AZEzsDaz7MgXGX58QcA4yUNwpaN90bdjY88TPmKFeFYQZ5YKrJPm0dpebI0GRKZJOelfiMcXSzh26iF7A" alt="المناسبات الوطنية في مدرسة الوجود" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="9ec937b3d41748ff===../../images/hero_school_environment.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="المناسبات الوطنية" data-fr="Événements nationaux" data-design-text-token="title-lg">المناسبات الوطنية</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="تخليد المحطات الوطنية بروح تربوية ومسؤولية." data-fr="Célébration des journées nationales avec les élèves." data-design-text-token="body-sm">تخليد المحطات الوطنية بروح تربوية ومسؤولية.</p>
+            </div>
+          </a>
+
+          <a href="#cta-inquiry" data-category="events" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="js-activity-card group bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden hover:border-primary flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTfsbqW3IGTf-J4ZGFCJzPyIbWeje0X--0VlPgV2Nk4p4FfaeuwPE7P3Xp71LYgtP-lcj3vsDzGYkK8lZCKNvCe-pXHmCZqO7bfrgJP7rSGDCsqAlJtbXw1KCS7MdmmmOcbCkUAKESUWIfi1o6zuIjkGjkWAIi73KBWXPe8a6IBsjmU40nEzdiTCSiqysPA9NYwU0-Pj6OtkecXQFQCj-Vl34Ig4-uBWQWuwMYV9-LdYaq03X-iH1GnFEOOXG2" alt="الاحتفالات المدرسية في مدرسة الوجود" class="w-full h-44 object-cover border-b border-outline-variant" data-stitch-original-src="ec13b3e18e045f24===../../images/activity_celebrations.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-on-surface group-hover:text-primary" data-ar="الاحتفالات المدرسية" data-fr="Célébrations scolaires" data-design-text-token="title-lg">الاحتفالات المدرسية</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-ar="لحظات فرح ومشاركة تجمع التلاميذ والأسرة التربوية." data-fr="Moments de joie réunissant les élèves et l&#39;équipe éducative." data-design-text-token="body-sm">لحظات فرح ومشاركة تجمع التلاميذ والأسرة التربوية.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. News and Announcements -->
+    <section id="news" class="bg-surface py-16 lg:py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span class="font-label text-label-md text-primary" data-ar="المستجدات" data-fr="Actualités" data-design-text-token="label-md">المستجدات</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-ar="آخر أخبار مدرسة الوجود" data-fr="Dernières actualités d&#39;El Woudjoud" data-design-text-token="headline-lg">آخر أخبار مدرسة الوجود</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-ar="إعلانات الإدارة" data-fr="Annonces" data-design-text-token="label-sm">إعلانات الإدارة</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="إعلانات الإدارة للأولياء" data-fr="Annonces de la direction" data-design-text-token="title-lg">إعلانات الإدارة للأولياء</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="مساحة مخصصة لنشر البلاغات الرسمية والمواعيد المعتمدة بعد تأكيدها من إدارة المدرسة." data-fr="Espace dédié aux communiqués officiels et informations confirmées par la direction." data-design-text-token="body-md">مساحة مخصصة لنشر البلاغات الرسمية والمواعيد المعتمدة بعد تأكيدها من إدارة المدرسة.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <a href="#cta-inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-brand-burgundy">
+                <span data-ar="اقرأ المزيد" data-fr="Lire la suite" data-design-text-token="label-lg">اقرأ المزيد</span>
+                <span class="material-symbols-outlined text-title-md js-dir-arrow" aria-hidden="true">arrow_back</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-ar="الأنشطة والفعاليات" data-fr="Activités" data-design-text-token="label-sm">الأنشطة والفعاليات</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="متابعة الأنشطة التربوية" data-fr="Suivi des activités éducatives" data-design-text-token="title-lg">متابعة الأنشطة التربوية</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="ملخصات وتقارير مصورة للأنشطة المدرسية والألعاب التربوية المنظمة مع التلاميذ." data-fr="Comptes rendus et photos des ateliers éducatifs et jeux organisés avec les élèves." data-design-text-token="body-md">ملخصات وتقارير مصورة للأنشطة المدرسية والألعاب التربوية المنظمة مع التلاميذ.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <a href="#activities" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-brand-burgundy">
+                <span data-ar="اقرأ المزيد" data-fr="Lire la suite" data-design-text-token="label-lg">اقرأ المزيد</span>
+                <span class="material-symbols-outlined text-title-md js-dir-arrow" aria-hidden="true">arrow_back</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-ar="أخبار المدرسة" data-fr="Vie de l&#39;école" data-design-text-token="label-sm">أخبار المدرسة</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-ar="المناسبات والفعاليات الموسمية" data-fr="Événements et célébrations" data-design-text-token="title-lg">المناسبات والفعاليات الموسمية</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="توثيق للمشاركات الوطنية والاحتفالات المدرسية المعتمدة على الصفحة الرسمية للمدرسة." data-fr="Documentation des célébrations scolaires et journées nationales publiées par l&#39;école." data-design-text-token="body-md">توثيق للمشاركات الوطنية والاحتفالات المدرسية المعتمدة على الصفحة الرسمية للمدرسة.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <a href="#activities" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-brand-burgundy">
+                <span data-ar="اقرأ المزيد" data-fr="Lire la suite" data-design-text-token="label-lg">اقرأ المزيد</span>
+                <span class="material-symbols-outlined text-title-md js-dir-arrow" aria-hidden="true">arrow_back</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Parent CTA -->
+    <section id="cta-inquiry" class="bg-brand-burgundy text-on-brand-burgundy py-16 lg:py-20 border-t-4 border-brand-gold">
+      <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-lg text-center flex flex-col items-center gap-gutter-lg">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-brand-burgundy text-balance" data-ar="هل ترغب في معرفة المزيد عن مدرسة الوجود؟" data-fr="Vous souhaitez en savoir plus sur El Woudjoud School ?" data-design-text-token="headline-lg">هل ترغب في معرفة المزيد عن مدرسة الوجود؟</h2>
+        <p class="font-body text-body-lg text-on-brand-burgundy max-w-prose text-pretty" data-ar="يسعدنا استقبال استفساراتكم وتقديم المعلومات اللازمة حول المدرسة وأنشطتها التعليمية." data-fr="Nous sommes à votre écoute pour répondre à vos questions concernant l&#39;école et ses activités éducatives." data-design-text-token="body-lg">يسعدنا استقبال استفساراتكم وتقديم المعلومات اللازمة حول المدرسة وأنشطتها التعليمية.</p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="#footer-contact" class="inline-flex items-center justify-center px-gutter-lg py-3.5 rounded-md bg-surface-container-lowest text-primary hover:bg-surface-container font-label text-label-lg shadow-sm" data-ar="أرسل استفسارك" data-fr="Envoyer une demande" data-design-text-token="label-lg">أرسل استفسارك</a>
+          <a href="tel:0557861905" class="inline-flex items-center justify-center px-gutter-lg py-3.5 rounded-md border border-on-brand-burgundy text-on-brand-burgundy hover:bg-brand-red font-label text-label-lg" data-ar="اتصل بنا" data-fr="Nous contacter" data-design-text-token="label-lg">اتصل بنا</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 14. Consistent Footer -->
+  <footer id="footer-contact" class="bg-brand-charcoal text-on-brand-charcoal py-14 border-t border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <!-- Brand Column -->
+      <div class="flex flex-col gap-gutter-md">
+        <div class="inline-flex self-start bg-surface-container-lowest rounded-md p-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArb5DtucEVHHCu9jknVDSjfAV7KF3j2weBBh5tGGICaFg5HBMz5-YTcUmbzys9CjTOnTNuJlZT60TWgYACkIBbgPng74Ay4mB_RC1o7BQAnwieEYQW4QGfkDM1PjJX4GCP9KfXtGiQtgzvDASs43bYPo5f4JbJ46yf0JpXQRP1aMCgVQVM1Xll_eUM8bCqFfNB57Tt7It0-K9oyjm-Y001V2ZfwqRhAKycQUg9g_CAykoht0A28Lt19fA" alt="شعار مدرسة الوجود — El Woudjoud School" class="h-14 w-auto object-contain" data-stitch-original-src="a2ea75aa602bc71a===../../uploads/download-1-ab8006.jpg">
+        </div>
+        <p class="font-body text-body-sm text-on-brand-charcoal" data-ar="مدرسة الوجود — معًا نصنع مستقبلًا أفضل لأبنائنا." data-fr="El Woudjoud School — Ensemble, construisons le meilleur avenir pour nos enfants." data-design-text-token="body-sm">مدرسة الوجود — معًا نصنع مستقبلًا أفضل لأبنائنا.</p>
+      </div>
+
+      <!-- Navigation Column -->
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-brand-gold" data-ar="روابط سريعة" data-fr="Navigation" data-design-text-token="title-md">روابط سريعة</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm">
+          <li><a href="#hero" class="hover:text-brand-gold" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a></li>
+          <li><a href="#about" class="hover:text-brand-gold" data-ar="من نحن" data-fr="À propos">من نحن</a></li>
+          <li><a href="#programs" class="hover:text-brand-gold" data-ar="برامجنا التعليمية" data-fr="Programmes">برامجنا التعليمية</a></li>
+          <li><a href="#activities" class="hover:text-brand-gold" data-ar="الأنشطة" data-fr="Activités">الأنشطة</a></li>
+          <li><a href="#news" class="hover:text-brand-gold" data-ar="الأخبار والإعلانات" data-fr="Actualités">الأخبار والإعلانات</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Column -->
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-brand-gold" data-ar="معلومات الاتصال" data-fr="Contact" data-design-text-token="title-md">معلومات الاتصال</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm">
+          <li class="flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-brand-gold shrink-0" aria-hidden="true">location_on</span>
+            <span>Rue Mohamed GACEM N°05, Sur la route principale de Brakni, Blida, Algeria</span>
+          </li>
+          <li class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-brand-gold shrink-0" aria-hidden="true">call</span>
+            <a href="tel:0557861905" dir="ltr" class="hover:text-brand-gold tabular-nums">0557 86 19 05</a>
+          </li>
+          <li class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-brand-gold shrink-0" aria-hidden="true">mail</span>
+            <a href="mailto:ecoleelwoudjoud@gmail.com" dir="ltr" class="hover:text-brand-gold">ecoleelwoudjoud@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social & Language Column -->
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-brand-gold" data-ar="التواصل واللغة" data-fr="Réseaux &amp; Langue" data-design-text-token="title-md">التواصل واللغة</h3>
+        <a href="https://www.facebook.com/ELWOUDJOUDSCHOOL/?locale=ar_AR" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-brand-charcoal hover:text-brand-gold">
+          <span class="material-symbols-outlined text-title-md text-brand-gold" aria-hidden="true">public</span>
+          <span data-ar="الصفحة الرسمية على فيسبوك" data-fr="Page Facebook officielle">الصفحة الرسمية على فيسبوك</span>
+        </a>
+        <div class="pt-2">
+          <button type="button" onclick="setLanguage(document.documentElement.lang === &#39;ar&#39; ? &#39;fr&#39; : &#39;ar&#39;)" class="px-4 py-1.5 rounded-full border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-on-brand-gold font-label text-label-sm">
+            <span data-ar="التبديل إلى الفرنسية (FR)" data-fr="Passer en arabe (العربية)">التبديل إلى الفرنسية (FR)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg mt-10 pt-6 border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm">
+      <p data-ar="© مدرسة الوجود — البليدة، الجزائر. جميع البيانات قابلة للمراجعة من طرف الإدارة." data-fr="© El Woudjoud School — Blida, Algérie. Informations soumises à validation de la direction.">© مدرسة الوجود — البليدة، الجزائر. جميع البيانات قابلة للمراجعة من طرف الإدارة.</p>
+    </div>
+  </footer>
+
+  <script>
+    function setLanguage(lang) {
+      var html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('[data-ar][data-fr]').forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+
+      document.querySelectorAll('.js-dir-arrow').forEach(function (icon) {
+        icon.textContent = lang === 'ar' ? 'arrow_back' : 'arrow_forward';
+      });
+
+      var btnAr = document.getElementById('btn-lang-ar');
+      var btnFr = document.getElementById('btn-lang-fr');
+      if (lang === 'ar') {
+        btnAr.className = 'px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm';
+        btnAr.setAttribute('aria-pressed', 'true');
+        btnFr.className = 'px-3 py-1 rounded-full text-on-surface font-label text-label-sm hover:text-primary';
+        btnFr.setAttribute('aria-pressed', 'false');
+      } else {
+        btnFr.className = 'px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm';
+        btnFr.setAttribute('aria-pressed', 'true');
+        btnAr.className = 'px-3 py-1 rounded-full text-on-surface font-label text-label-sm hover:text-primary';
+        btnAr.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-menu');
+      var btn = document.getElementById('mobile-menu-toggle');
+      var isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+
+    function closeMobileMenu() {
+      var menu = document.getElementById('mobile-menu');
+      var btn = document.getElementById('mobile-menu-toggle');
+      if (!menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function filterActivities(category, clickedBtn) {
+      document.querySelectorAll('.js-act-filter').forEach(function (btn) {
+        btn.className = 'js-act-filter px-4 py-1.5 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary font-label text-label-sm';
+      });
+      clickedBtn.className = 'js-act-filter px-4 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm';
+
+      document.querySelectorAll('.js-activity-card').forEach(function (card) {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

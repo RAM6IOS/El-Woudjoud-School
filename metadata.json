@@ -1,0 +1,6 @@
+{
+  "name": "El Woudjoud School",
+  "description": "Bilingual Arabic and French institutional web application for El Woudjoud School in Blida, Algeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
